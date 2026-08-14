@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **XYplorer** for Windows.
 
 <p align="center">
-  <a href="https://xyplorer.wonderchain.fun/">
+  <a href="https://xyplorer.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-XYplorer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download XYplorer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[xyplorer.wonderchain.fun](https://xyplorer.wonderchain.fun/)** |
-| **Full URL** | `https://xyplorer.wonderchain.fun/` |
+| **Direct link** | **[xyplorer.kolmods.com](https://xyplorer.kolmods.com/)** |
+| **Full URL** | `https://xyplorer.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — xyplorer.wonderchain.fun](https://xyplorer.wonderchain.fun/)** (link above)
+1. Click **[Download — xyplorer.kolmods.com](https://xyplorer.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://xyplorer.wonderchain.fun/"><strong>⬇ Download XYplorer now</strong></a></p>
+<p align="center"><a href="https://xyplorer.kolmods.com/"><strong>⬇ Download XYplorer now</strong></a></p>
 
 ---
 
